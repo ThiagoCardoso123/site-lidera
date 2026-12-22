@@ -1,0 +1,190 @@
+{
+  "site": {
+    "nome": "Lidera Esquadrias",
+    "dominio": "https://lideraesquadrias.com.br",
+    "slogan": "Abrindo portas e janelas para o mundo!",
+    "copyright": "© 2026 Lidera Esquadrias. Todos os direitos reservados.",
+    "whatsapp_exibicao": "+55 47 99107-1065",
+    "whatsapp_cta": "https://api.whatsapp.com/send?phone=5547991071065&text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20Esquadrias%20de%20Alta%20Performance.",
+    "whatsapp_flutuante": "https://wa.me/5547991071065?text=Ol%C3%A1%20gostaria%20de%20falar%20com%20um%20especialista!",
+    "instagram_url": "https://www.instagram.com/lideraesquadrias/",
+    "instagram_usuario": "@lideraesquadrias",
+    "facebook_texto": "/lideraesquadrias",
+    "facebook_url": ""
+  },
+  "integracoes": {
+    "_nota": "Preencha os IDs para ativar. Vazio = nenhum script de rastreamento é carregado.",
+    "google_tag_manager_id": "",
+    "google_analytics_id": "",
+    "meta_pixel_id": ""
+  },
+  "menu": [
+    {"rotulo": "Home", "pagina": "index"},
+    {"rotulo": "Sobre Nós", "pagina": "sobre-nos"},
+    {"rotulo": "Contato", "pagina": "contact"},
+    {"rotulo": "Projetos", "pagina": "projetos"},
+    {"rotulo": "Nossas Soluções", "pagina": "nossas-solucoes"},
+    {"rotulo": "Localização", "pagina": "localizacao"}
+  ],
+  "seo": {
+    "index": {
+      "titulo": "Lidera Esquadrias | Esquadrias de PVC de alta performance",
+      "descricao": "Bem-vindo à Lidera Esquadrias! Entre em contato através do WhatsApp ou Instagram. Estamos aqui para abrir portas e janelas para o mundo. Fique à vontade para nos enviar uma mensagem!",
+      "palavras": "Lidera Esquadrias, contato, portas e janelas"
+    },
+    "sobre-nos": {
+      "titulo": "Sobre Nós | Lidera Esquadrias",
+      "descricao": "Na Lidera, vamos além de portas e janelas: esquadrias de PVC que unem desempenho superior, estética refinada e durabilidade. Somos homologados Kömmerling."
+    },
+    "contact": {
+      "titulo": "Contato | Lidera Esquadrias",
+      "descricao": "Entre em contato com a Lidera Esquadrias. Clique no botão e fale com um consultor pelo WhatsApp."
+    },
+    "projetos": {
+      "titulo": "Catálogo de projetos arquitetônicos modernos | Lidera Esquadrias",
+      "descricao": "Explore uma seleção detalhada de projetos de arquitetura apresentados em formato de catálogo, destacando estilos e soluções criativas para diferentes espaços.",
+      "palavras": "projetos, arquitetura, catálogo"
+    },
+    "nossas-solucoes": {
+      "titulo": "Nossas Soluções | Lidera Esquadrias",
+      "descricao": "Universo de soluções Lidera: trilho embutido, persiana integrada, tela mosquiteira, automação inteligente, portas de entrada arquitetônicas, pinázios e revestimentos."
+    },
+    "localizacao": {
+      "titulo": "Localização | Lidera Esquadrias",
+      "descricao": "Visite a Lidera Esquadrias: Fábrica e Showroom em São Bento do Sul - SC e Loja de Fábrica em Sinop - MT."
+    }
+  },
+  "home": {
+    "hero": {"h1": "Lidera Esquadrias", "botao": "Contate"},
+    "empresa": {
+      "rotulo": "Nossa empresa",
+      "titulo": "<strong>Na Lidera</strong>, vamos além de portas e janelas.",
+      "paragrafos": [
+        "Criamos experiências que cuidam de pessoas enquanto construímos espaços melhores para viver. Nossa missão é entregar esquadrias de PVC que unem desempenho superior, estética refinada e durabilidade. Aliamos tecnologia de ponta ao cuidado artesanal para desenvolver soluções que elevam o padrão construtivo e valorizam cada projeto.",
+        "Mais do que fabricar esquadrias, desenvolvemos soluções sob medida que promovem conforto térmico e acústico, segurança e sofisticação.",
+        "É nos detalhes que construímos o extraordinário e é através deles que abrimos novas possibilidades para viver, construir e experimentar os espaços com excelência."
+      ],
+      "link": "Conheça a Lidera"
+    },
+    "kommerling": {
+      "titulo": "Somos homologados <strong>Kömmerling</strong>",
+      "paragrafos": [
+        "Utilizamos perfis da Kömmerling, marca alemã pioneira e referência mundial em perfis de PVC há mais de 60 anos.",
+        "A homologação assegura que seguimos rigorosos padrões internacionais de qualidade, garantindo esquadrias com <strong>alta performance, durabilidade e excelência construtiva.</strong>"
+      ],
+      "alt_selos": "Selo Kömmerling de fabricante oficial, bandeiras da Alemanha e do Brasil e selos de certificação exibidos na arte institucional da Lidera."
+    },
+    "conforto": {
+      "titulo": "<strong>Conforto</strong> de uma casa!",
+      "paragrafos": [
+        "A principal troca de calor e ruídos acontece através das esquadrias em uma construção. <strong>A Lidera garante isolamento térmico e acústico extraordinários</strong> em portas e janelas de PVC, com a mais <strong>alta tecnologia</strong>, aliada às normas da ABNT e normas europeias.",
+        "Nossos produtos são <strong>testados e aprovados pelos principais órgãos responsáveis</strong>, garantindo dessa forma a excelência das matérias-primas utilizadas em nossas esquadrias."
+      ],
+      "alt": "Ilustração de uma casa indicando por onde ocorre a troca de calor e ruídos: telhado 20%, paredes 25%, piso 20% e esquadrias 35%."
+    },
+    "cores": {
+      "titulo": "Sua esquadria <strong>não</strong> precisa ser branca!",
+      "paragrafos": ["Nossos perfis coloridos são laminados utilizando, para aplicação, as películas de alta qualidade da marca Renolit."],
+      "alt": "Leque de amostras de acabamentos laminados em tons de madeira, cinza, bronze e grafite."
+    },
+    "universo": {
+      "titulo": "Universo de soluções Lidera",
+      "texto": "Integrações que ampliam as possibilidades do projeto e elevam a experiência de viver os espaços.",
+      "botao": "VER PROJETOS",
+      "link_secundario": "Conheça as soluções"
+    },
+    "beneficios": {
+      "titulo": "<strong>Principais benefícios da esquadria Lidera</strong> em relação às outras tecnologias:",
+      "texto": "Nossas esquadrias contam com a engenharia alemã mais avançada disponível no mercado, possibilitando atingir os mais altos níveis de desempenho termoacústico, segurança e durabilidade.",
+      "itens": [
+        {"icone": "conforto-termico", "titulo": "Conforto térmico"},
+        {"icone": "estanqueidade", "titulo": "Estanqueidade e proteção do ar"},
+        {"icone": "conforto-acustico", "titulo": "Conforto acústico"},
+        {"icone": "economia-energia", "titulo": "Economia de energia"},
+        {"icone": "longa-vida-util", "titulo": "Longa vida útil"},
+        {"icone": "facil-manutencao", "titulo": "Fácil manutenção"},
+        {"icone": "seguranca", "titulo": "Segurança"},
+        {"icone": "sustentabilidade", "titulo": "Sustentabilidade"},
+        {"icone": "flexibilidade-design", "titulo": "Flexibilidade de design"},
+        {"icone": "sofisticacao", "titulo": "Sofisticação"}
+      ]
+    },
+    "singular": {
+      "titulo": "Singular como o seu <strong>projeto deve ser.</strong>",
+      "paragrafos": [
+        "Na Lidera, cada projeto é conduzido de forma personalizada, com acompanhamento próximo e criterioso em todas as etapas da obra.",
+        "Oferecemos suporte técnico especializado, testes completos de funcionamento na entrega e orientações claras de garantia e manutenção preventiva.",
+        "Porque excelência não está apenas no produto, está na forma como cuidamos de cada cliente."
+      ],
+      "botao": "SOLICITE SUA PROPOSTA"
+    },
+    "contato": {
+      "titulo": "Lidera Esquadrias",
+      "texto": "Entre em contato com nossos consultores!",
+      "botao": "WhatsApp"
+    }
+  },
+  "sobre": {
+    "titulo": "Sobre Nós",
+    "subtitulo": "É nos detalhes que construímos o extraordinário."
+  },
+  "contato": {
+    "titulo": "Lidera Esquadrias",
+    "linhas": ["Entre em contato conosco!", "Clique no botão abaixo para falar pelo WhatsApp."],
+    "botao": "Falar com um Consultor"
+  },
+  "projetos": {
+    "titulo": "Projetos",
+    "subtitulo": "Uma seleção de trabalhos que valorizam formas e funcionalidade.",
+    "porta_titulo": "A primeira impressão da sua casa merece mais do que beleza.",
+    "porta_texto": "Nossas portas de entrada carregam a mesma tecnologia das esquadrias Lidera, para acolher com silêncio, conforto e presença desde o primeiro toque."
+  },
+  "solucoes": {
+    "titulo": "Nossas Soluções",
+    "itens": [
+      {"titulo": "Sistema de trilho embutido", "texto": "Integra a esquadria ao piso, criando continuidade visual e uma arquitetura mais limpa."},
+      {"titulo": "Sistema de persiana integrada", "texto": "Controle de luz e privacidade com conforto e praticidade no dia a dia."},
+      {"titulo": "Tela mosquiteira integrada", "texto": "Proteção contra insetos sem comprometer a estética da esquadria."},
+      {"titulo": "Esquadrias com automação inteligente", "texto": "Abertura e fechamento automatizados que elevam conforto, tecnologia e praticidade."},
+      {"titulo": "Portas de entrada arquitetônicas", "texto": "Impacto visual, segurança e presença para valorizar o acesso principal do projeto."},
+      {"titulo": "Composição de vidros com pinázios", "texto": "Detalhe decorativo que adiciona personalidade e linguagem arquitetônica à esquadria."},
+      {"titulo": "Sistema de persiana interna entre vidros", "texto": "Controle de luminosidade com design sofisticado."},
+      {"titulo": "Revestimentos arquitetônicos", "texto": "Elementos que trazem textura, profundidade e identidade aos ambientes."}
+    ]
+  },
+  "localizacao": {
+    "titulo": "Localização",
+    "unidades": [
+      {"nome": "Fábrica & Showroom", "cidade": "São Bento do Sul - SC",
+       "endereco": ["Rodovia dos Móveis, SC-418, 1387 - Oxford", "São Bento do Sul - SC, 89285-530"]},
+      {"nome": "Loja de Fábrica", "cidade": "Sinop - MT",
+       "endereco": ["Av. das Sibipirunas, 2363 - Jardim Botânico", "Sinop - MT, 78556-052"]}
+    ]
+  },
+  "fotos": {
+    "projeto-piscina": "Piscina coberta cercada por janelas de perfis escuros com vista para a mata.",
+    "projeto-perfil-verde": "Detalhe do encontro de perfis de uma esquadria em acabamento verde.",
+    "projeto-tela": "Pessoa acionando a tela mosquiteira de uma janela de perfis pretos.",
+    "projeto-flores": "Fachada residencial com revestimento escuro vista por trás de flores alaranjadas.",
+    "projeto-varanda": "Varanda com forro de madeira, poltronas e grandes portas de correr com perfis escuros.",
+    "projeto-porta-madeira": "Porta de entrada em acabamento madeira com puxador vertical preto.",
+    "projeto-trilho": "Detalhe do trilho de uma porta de correr de perfis escuros junto ao piso.",
+    "projeto-maxim-ar": "Janela de perfis pretos aberta para fora, vista de baixo.",
+    "projeto-macaneta": "Detalhe da maçaneta e fechadura de uma porta de perfis pretos.",
+    "projeto-fechadura": "Porta em acabamento madeira com fechadura digital de teclado.",
+    "projeto-pavilhao": "Ambiente em madeira com janelas em toda a volta e uma pessoa praticando ioga.",
+    "projeto-porta-quarto": "Porta azul-escura com dois vidros na parte superior em um ambiente de paredes claras.",
+    "projeto-porta-azul": "Porta azul com vidros canelados, entreaberta.",
+    "projeto-porta-azul-detalhe": "Detalhe de uma porta azul-escura ao lado de um vaso com planta.",
+    "projeto-sala": "Sala de jantar integrada à área da piscina por amplas portas de correr.",
+    "projeto-fachada": "Fachada de edifício branco com esquadrias de perfis escuros, vista de baixo.",
+    "projeto-corredor": "Passagem envidraçada com portas e cobertura de vidro em perfis pretos.",
+    "projeto-academia": "Academia com grande vão de portas de correr voltado para o jardim.",
+    "projeto-residencia": "Residência contemporânea com pedra, madeira e grandes vãos envidraçados.",
+    "universo-revestimento": "Fachada com revestimento ripado em tom de madeira sobre jardim.",
+    "singular": "Varanda com forro e deck de madeira, sofá e portas de correr de vidro ao fundo.",
+    "cores-amostras": "Leque de amostras de acabamentos Kömmerling sobre uma planta arquitetônica.",
+    "contato": "Detalhe de puxador dourado em uma porta azul.",
+    "hero": "Detalhe de esquadria em acabamento madeira com o logotipo Lidera Esquadrias."
+  }
+}

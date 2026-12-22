@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lideraesquadrias.com.br/sitemap.xml

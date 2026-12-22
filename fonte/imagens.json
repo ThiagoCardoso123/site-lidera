@@ -1,0 +1,427 @@
+{
+ "hero": {
+  "w": 2800,
+  "h": 3502,
+  "larguras": [
+   800,
+   1280,
+   1920,
+   2560
+  ],
+  "origem": "assets/home/sem-nome-post-para-instagram-45-QVcOpyAWhmHSSq5g.jpg",
+  "recorte": null
+ },
+ "hero-madeira": {
+  "w": 2800,
+  "h": 1401,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/home/sem-nome-post-para-instagram-45-QVcOpyAWhmHSSq5g.jpg",
+  "recorte": [
+   0,
+   0.6,
+   1,
+   1
+  ]
+ },
+ "selos-home": {
+  "w": 2800,
+  "h": 1556,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/home/2.jpg-te6pTPGFm6xKBjB9.jpg",
+  "recorte": [
+   0,
+   0.676,
+   1,
+   1
+  ]
+ },
+ "selos-home-m": {
+  "w": 2296,
+  "h": 1076,
+  "larguras": [
+   800,
+   1400,
+   2296
+  ],
+  "origem": "assets/home/2.jpg-te6pTPGFm6xKBjB9.jpg",
+  "recorte": [
+   0.09,
+   0.676,
+   0.91,
+   0.9
+  ]
+ },
+ "selos-sobre": {
+  "w": 2800,
+  "h": 1572,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/sobre/captura-de-tela-2026-04-21-ai-s-13.09.15-MVk8YkSePLfmr3Pp.png",
+  "recorte": [
+   0,
+   0.676,
+   1,
+   1
+  ]
+ },
+ "selos-sobre-m": {
+  "w": 2296,
+  "h": 1087,
+  "larguras": [
+   800,
+   1400,
+   2296
+  ],
+  "origem": "assets/sobre/captura-de-tela-2026-04-21-ai-s-13.09.15-MVk8YkSePLfmr3Pp.png",
+  "recorte": [
+   0.09,
+   0.676,
+   0.91,
+   0.9
+  ]
+ },
+ "conforto-diagrama": {
+  "w": 1288,
+  "h": 493,
+  "larguras": [
+   660,
+   1288
+  ],
+  "origem": "assets/home/img_2492.jpg-p5vg2SM9TWpHOZo7.jpg",
+  "recorte": [
+   0.012,
+   0.505,
+   0.988,
+   0.992
+  ]
+ },
+ "cores-leque": {
+  "w": 2732,
+  "h": 1638,
+  "larguras": [
+   700,
+   1400,
+   2000
+  ],
+  "origem": "assets/home/img_2494.jpg-ORkBzBbavtL8mBMS.jpg",
+  "recorte": [
+   0.012,
+   0.285,
+   0.988,
+   0.995
+  ]
+ },
+ "cores-amostras": {
+  "w": 2800,
+  "h": 3695,
+  "larguras": [
+   800,
+   1400,
+   2000
+  ],
+  "origem": "assets/home/img_2487.jpg-gIuiPzYUnDEBpW4Z.jpg",
+  "recorte": null
+ },
+ "universo-revestimento": {
+  "w": 1341,
+  "h": 1580,
+  "larguras": [
+   480,
+   800,
+   1340
+  ],
+  "origem": "assets/home/fundo-eO8Mj72q2D68t57l.png",
+  "recorte": [
+   0.512,
+   0.672,
+   0.991,
+   0.995
+  ]
+ },
+ "singular": {
+  "w": 2800,
+  "h": 2860,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/home/captura-de-tela-2026-04-21-ai-s-14.28.37-lJLKBJpSJ4yqJ9IW.png",
+  "recorte": [
+   0,
+   0.29,
+   1,
+   0.885
+  ]
+ },
+ "solucoes-topo": {
+  "w": 2800,
+  "h": 1032,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/solucoes/7.jpg-jzV6Z2m8HjhEdLex.jpg",
+  "recorte": [
+   0,
+   0,
+   1,
+   0.215
+  ]
+ },
+ "solucoes-base": {
+  "w": 2800,
+  "h": 1032,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/solucoes/7.jpg-jzV6Z2m8HjhEdLex.jpg",
+  "recorte": [
+   0,
+   0.785,
+   1,
+   1
+  ]
+ },
+ "contato": {
+  "w": 2800,
+  "h": 4977,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/contato/whatsapp-image-2026-04-22-at-15.21.21-ZCafGHEZhlqHVJTT.jpg",
+  "recorte": null
+ },
+ "projeto-residencia": {
+  "w": 2800,
+  "h": 4200,
+  "larguras": [
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/projetos/lidera-setembro-45-2-A3QlZjEx0WUGVEKG.jpg",
+  "recorte": null
+ },
+ "projeto-varanda": {
+  "w": 2800,
+  "h": 4196,
+  "larguras": [
+   480,
+   800,
+   1400,
+   2000
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-22-at-15.21.22-1-x28NQ1tgEIS4QhDH.jpg",
+  "recorte": null
+ },
+ "projeto-fachada": {
+  "w": 2800,
+  "h": 4196,
+  "larguras": [
+   480,
+   800,
+   1400,
+   2000
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.37-1-g6d4hG8aoRDbziSM.jpg",
+  "recorte": null
+ },
+ "projeto-porta-quarto": {
+  "w": 2800,
+  "h": 4196,
+  "larguras": [
+   480,
+   800,
+   1400,
+   2000,
+   2800
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-17.53.30-UmRWY4PwTn4KFDXy.jpg",
+  "recorte": null
+ },
+ "projeto-macaneta": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-22-at-15.21.22-2-d3S6ooEGFoQwyF2j.jpg",
+  "recorte": null
+ },
+ "projeto-porta-azul-detalhe": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.35-1-IEMn3WU1vpfDrhPa.jpg",
+  "recorte": null
+ },
+ "projeto-porta-azul": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.35-2-xILmNtFCie99qAlH.jpg",
+  "recorte": null
+ },
+ "projeto-fechadura": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.35-4-wKdMTvcSOIGrXIRt.jpg",
+  "recorte": null
+ },
+ "projeto-sala": {
+  "w": 1280,
+  "h": 854,
+  "larguras": [
+   640,
+   1280
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.35-5-5VWZr88LprbcKU2v.jpg",
+  "recorte": null
+ },
+ "projeto-perfil-verde": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.35-XVqaPiXnoLG6WNaT.jpg",
+  "recorte": null
+ },
+ "projeto-maxim-ar": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.36-1-OzXbyjX6YVfzZnuf.jpg",
+  "recorte": null
+ },
+ "projeto-trilho": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.36-3-xW72nbhBX0WEeSG7.jpg",
+  "recorte": null
+ },
+ "projeto-academia": {
+  "w": 1280,
+  "h": 854,
+  "larguras": [
+   640,
+   1280
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.36-4-kFcVKjrT6DGt6cKP.jpg",
+  "recorte": null
+ },
+ "projeto-corredor": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.36-5-THkY8t80wCdJXTjF.jpg",
+  "recorte": null
+ },
+ "projeto-porta-madeira": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.36-I6K3RyDEotYdaJuU.jpg",
+  "recorte": null
+ },
+ "projeto-pavilhao": {
+  "w": 1024,
+  "h": 1536,
+  "larguras": [
+   480,
+   1024
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.37-2-arhsHaSt9yc9o511.jpg",
+  "recorte": null
+ },
+ "projeto-tela": {
+  "w": 1024,
+  "h": 1536,
+  "larguras": [
+   480,
+   1024
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.37-3-NuHBbPqxZBo6gzMW.jpg",
+  "recorte": null
+ },
+ "projeto-piscina": {
+  "w": 854,
+  "h": 1280,
+  "larguras": [
+   480,
+   854
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.37-q6kdzzXjGUgZhwjB.jpg",
+  "recorte": null
+ },
+ "projeto-flores": {
+  "w": 1024,
+  "h": 1536,
+  "larguras": [
+   480,
+   1024
+  ],
+  "origem": "assets/projetos/whatsapp-image-2026-04-28-at-13.12.38-yaOlwcV50CucIKLr.jpg",
+  "recorte": null
+ },
+ "_marca": {
+  "logo": [
+   818,
+   277
+  ],
+  "simbolo": [
+   204,
+   270
+  ]
+ }
+}
