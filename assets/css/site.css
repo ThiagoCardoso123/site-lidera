@@ -84,7 +84,11 @@ html.js li[data-reveal] { transition-delay: calc(.1s + var(--i, 0) * 45ms); }
 /* ---------- Cabeçalho ---------- */
 .topo { position: fixed; inset: 0 0 auto 0; z-index: 50; padding: 30px 0; transition: padding .3s, background-color .3s; }
 .topo::before { content: ""; position: absolute; inset: 0 0 -40px 0; background: linear-gradient(rgba(0, 0, 0, .5), transparent); pointer-events: none; transition: opacity .3s; }
-.topo--solido { padding: 12px 0; background: rgba(10, 10, 10, .86); backdrop-filter: blur(12px); }
+.topo--solido { padding: 12px 0; }
+/* o desfoque fica num pseudo-elemento: aplicado direto no cabeçalho, ele prende o menu fixo do celular dentro da barra */
+.topo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(10, 10, 10, .86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); opacity: 0; transition: opacity .3s; pointer-events: none; }
+.topo--solido::after { opacity: 1; }
+.menu-aberto .topo::after { opacity: 0; }
 .topo--solido::before { opacity: 0; }
 .topo__in { position: relative; width: min(100% - 2 * var(--margem), var(--largura)); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .topo__logo { display: block; flex: none; }
@@ -108,7 +112,7 @@ html.js li[data-reveal] { transition-delay: calc(.1s + var(--i, 0) * 45ms); }
   .topo__menu span { display: block; width: 28px; height: 1.5px; background: var(--branco); transition: transform .3s; }
   .menu-aberto .topo__menu span:first-child { transform: translateY(4.75px) rotate(45deg); }
   .menu-aberto .topo__menu span:last-child { transform: translateY(-4.75px) rotate(-45deg); }
-  .nav { position: fixed; inset: 0; z-index: 1; flex-direction: column; align-items: flex-start; justify-content: center; gap: 40px; padding: 96px var(--margem) 48px; background: #0B0B0B; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; overflow-y: auto; }
+  .nav { position: fixed; inset: 0; z-index: 1; flex-direction: column; align-items: flex-start; justify-content: center; gap: 40px; padding: 96px var(--margem) 48px; height: 100vh; height: 100dvh; background: #0B0B0B; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; overflow-y: auto; }
   .menu-aberto .nav { opacity: 1; visibility: visible; }
   .nav ul { flex-direction: column; gap: 18px; }
   .nav li a { font: 500 clamp(26px, 7vw, 34px)/1.25 var(--f-titulo); }
